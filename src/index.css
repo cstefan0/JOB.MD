@@ -1,0 +1,30 @@
+/* Stiluri globale pentru aplicație */
+:root{
+  --bg:#f4f7f8;
+  --accent1:#00c28a;
+  --accent2:#0fb1a8;
+  --deep:#00796b;
+  --muted:#9bb3b1;
+}
+html,body,#root{height:100%;}
+body {
+  font-family: 'Inter', 'Arial', sans-serif;
+  margin: 0;
+  padding: 24px;
+  background-color: var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.page-container{
+  width:100%;
+  max-width:1200px;
+  margin: 0 auto;
+}
+
+.app-root{
+  min-height:100%;
+}
+
+/* small utility */
+.rounded-xxl{border-radius:26px}

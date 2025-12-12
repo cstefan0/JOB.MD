@@ -1,0 +1,443 @@
+﻿/* Carousel styles */
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s cubic-bezier(.4,0,.2,1);
+  will-change: transform;
+  gap: 24px;
+  min-width: 0;
+}
+.carousel-card {
+  min-width: 320px;
+  max-width: 340px;
+  background: linear-gradient(135deg,#eafff6 60%,#b6f7d6 100%);
+  border-radius: 32px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.10);
+  padding: 36px 28px;
+  margin: 0 8px;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 1.15rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid #fff;
+  position: relative;
+}
+.carousel-card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.18);
+  border-color: #38c172;
+}
+.carousel-card h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #234;
+}
+.carousel-card p {
+  color: #345;
+  font-size: 1.08rem;
+  margin-bottom: 0;
+}
+.carousel-nav {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s;
+}
+.carousel-nav:hover {
+  background: #38c172;
+  color: #fff;
+}
+@media (max-width: 900px) {
+  .carousel-card { min-width: 220px; max-width: 240px; padding: 18px 8px; }
+}
+:root{
+  --bg:#f4f7f8;
+  --accent1:#00c28a;
+  --accent2:#0fb1a8;
+  --deep:#00796b;
+  --muted:#9bb3b1;
+}
+/* global layout */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;padding:20px;background:var(--bg);font-family:Inter, Arial, sans-serif;color:#20343a;-webkit-font-smoothing:antialiased
+}
+.container{max-width:1200px;margin:0 auto}
+.rounded-xxl{border-radius:28px}
+
+/* Header */
+.site-header{margin-bottom:28px}
+.header-shell{display:flex;align-items:center;justify-content:space-between;background:#fff;padding:14px 22px;box-shadow:0 10px 30px rgba(21,38,61,0.06)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo-icon{width:44px;height:44px;border-radius:10px;background:linear-gradient(180deg,var(--accent2),var(--accent1));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.site-title{font-weight:700;font-size:18px;color:#20343a}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-link{
+  display:inline-flex;align-items:center;gap:10px;color:#35514f;text-decoration:none;font-weight:600;padding:8px 12px;border-radius:12px;
+  background:#fff;border:1px solid #e9f2f1;box-shadow:0 6px 18px rgba(12,34,30,0.04);transition:transform 160ms ease,box-shadow 160ms ease,background-color 160ms ease,color 160ms ease;
+}
+.nav-link:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(12,34,30,0.08);color:#0f3b36}
+.nav-link:active{transform:translateY(-1px)}
+.nav-link:focus{outline:3px solid rgba(0,194,138,0.12);outline-offset:2px}
+.nav-link .nav-icon{display:inline-flex;align-items:center;justify-content:center;opacity:0.95}
+.nav-link .nav-label{font-weight:600}
+
+/* General button polish */
+.cv-btn, .primary-button, .icon-btn, .locale {transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease}
+.cv-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#ffb66b,#ff9f4a);color:#063;border:none;padding:10px 14px;border-radius:14px;font-weight:800;cursor:pointer;text-decoration:none;box-shadow:0 10px 30px rgba(255,158,68,0.14);border:1px solid rgba(255,180,107,0.12)}
+.cv-btn:hover{transform:translateY(-3px);box-shadow:0 22px 46px rgba(255,158,68,0.20)}
+.cv-btn:focus{outline:3px solid rgba(255,180,107,0.18);outline-offset:2px}
+.icon-btn, .locale{border-radius:10px}
+.icon-btn:hover, .locale:hover{transform:translateY(-1px)}
+
+/* Results and job card styles */
+.job-results{margin-top:12px}
+.job-card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 8px 24px rgba(15,30,35,0.06)}
+.job-info{max-width:76%}
+.job-title{font-weight:700;color:#0f4b42;font-size:16px;margin-bottom:6px}
+.job-meta{color:#6b7f83;font-size:14px}
+.job-actions{display:flex;gap:10px;align-items:center}
+.apply-btn{background:var(--accent2);color:#fff;padding:10px 12px;border-radius:10px;border:none;cursor:pointer}
+.cv-link-small{background:#f4f6f8;padding:8px 10px;border-radius:10px;color:#20343a;text-decoration:none;border:1px solid #e8eef0}
+
+/* recent searches clickable */
+.recent-searches li{cursor:pointer}
+.recent-searches li:hover{opacity:0.95;color:#fff;transform:translateX(3px)}
+
+/* Categories */
+.categories-section{padding:18px 12px 8px}
+.categories-shell{padding:20px;background:#fff}
+.categories-list{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;list-style:none;padding:12px;margin:0}
+.category-item{display:inline-flex;align-items:center;gap:14px;padding:14px 20px;border-radius:14px;color:#0f3b36;background:#fff;cursor:pointer;border:1px solid #eef4f3;box-shadow:0 10px 30px rgba(12,34,30,0.04);min-width:180px;max-width:360px;transition:transform 160ms ease,box-shadow 160ms ease}
+.category-item:hover{transform:translateY(-6px);box-shadow:0 22px 46px rgba(12,34,30,0.08)}
+.category-item::before{display:none}
+.category-item .cat-icon{flex:0 0 44px;display:inline-flex;align-items:center;justify-content:center}
+.category-item .cat-icon img{width:44px;height:44px;display:block}
+.category-item .cat-label{font-weight:700}
+.category-item.view-all{background:linear-gradient(180deg,#eaf6ff,#dfeeff);color:#0b4b6b}
+.category-item.view-all::before{background:transparent}
+.category-item.active{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;border-color:transparent;box-shadow:0 22px 46px rgba(0,150,120,0.12)}
+
+/* small filter input for categories */
+.category-filter-input{display:block;width:100%;padding:10px 12px;margin-bottom:10px;border-radius:10px;border:1px solid #e6efee;background:#fff}
+.category-filter-input:focus{outline:2px solid rgba(0,150,120,0.12)}
+
+/* Filter modal */
+.filter-modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:1200}
+/* Modern filter modal styles */
+.filter-panel {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px 28px 24px 28px;
+  background: #fff;
+  color: #123;
+  border-radius: 22px;
+  box-shadow: 0 18px 48px rgba(0,0,0,0.13);
+  position: relative;
+  max-height: 92vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.filter-panel h2 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+.filter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1 1 auto;
+}
+.filter-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  font-size: 1.08rem;
+  margin-bottom: 0;
+  gap: 7px;
+}
+.filter-input, .filter-form select, .filter-form input[type="number"] {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #e6efee;
+  font-size: 1rem;
+  background: #f7fbfa;
+  transition: border-color 0.2s;
+}
+.filter-input:focus, .filter-form select:focus, .filter-form input[type="number"]:focus {
+  border-color: #00bfae;
+  outline: none;
+}
+.filter-form select[multiple], .filter-form select[size] {
+  min-height: 70px;
+  background: #f7fbfa;
+}
+.filter-form .actions-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  padding-bottom: 8px;
+  z-index: 2;
+}
+.primary-button {
+  background: linear-gradient(90deg,#00bfae,#00e6b0);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 28px;
+  font-size: 1.08rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,191,174,0.08);
+  transition: background 0.18s, box-shadow 0.18s;
+}
+.primary-button:hover {
+  background: linear-gradient(90deg,#00e6b0,#00bfae);
+  box-shadow: 0 4px 16px rgba(0,191,174,0.13);
+}
+.ghost-link {
+  background: #f7fbfa;
+  color: #00bfae;
+  border: 1px solid #e6efee;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 1.08rem;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+.ghost-link:hover {
+  background: #e6efee;
+  color: #009e8e;
+}
+.filter-close {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  border: none;
+  background: transparent;
+  font-size: 2.1rem;
+  color: #00bfae;
+  cursor: pointer;
+  transition: color 0.18s;
+}
+.filter-close:hover {
+  color: #009e8e;
+}
+
+/* CV form tweaks: full-width fields, better spacing and scrollability */
+.mini-cv, .cv-upload{display:block}
+.mini-cv .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini-cv-form input, .mini-cv-form select, .upload-form input[type=file]{width:100%;padding:10px;border-radius:10px;border:1px solid #eef2f4;margin-top:6px}
+.mini-cv-form label{display:block;margin-bottom:12px}
+.form-actions{margin-top:14px}
+.preview-card{background:#fff;border-radius:12px;padding:12px;border:1px solid #eef4f3}
+
+/* CV start menu buttons layout */
+.cv-start-menu .actions-row{display:flex;gap:12px}
+.cv-start-menu .primary-button{flex:1}
+
+/* Utility hidden class used by JS to toggle panels */
+.hidden { display: none !important; }
+
+/* When a CV panel is open, hide the modal header and start menu to show only panel content.
+   Keep the global back button visible (it lives directly under .filter-panel with id #cvPanelBack). */
+.filter-panel.cv-panel-open > :not(.filter-close):not(.cv-panel):not(#cvPanelBack) {
+  display: none !important;
+}
+
+/* When a CV panel is open, hide the page header and main content so only the modal is visible */
+body.cv-panel-open .site-header,
+body.cv-panel-open .hero-wrapper,
+body.cv-panel-open .page-container,
+body.cv-panel-open .site-footer {
+  display: none !important;
+}
+
+/* Make panels stack on small screens */
+@media (max-width:600px){
+  .mini-cv .grid-2{grid-template-columns:1fr}
+  .filter-panel.cv-modal{width:100%;max-width:100%;border-radius:12px;padding:18px}
+}
+.filter-close{position:absolute;right:18px;top:12px;border:none;background:transparent;font-size:22px}
+.overlay{position:fixed;inset:0;background:rgba(7,18,26,0.45);backdrop-filter:blur(2px);z-index:1100}
+.filter-form label{display:block;margin-bottom:12px}
+.filter-input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6efee}
+
+/* professions modal styles */
+.professions-listbox{max-height:420px;overflow:auto;margin-top:12px}
+.professions-listbox ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.professions-listbox li{padding:10px;border-radius:10px;background:#fff;border:1px solid #eef4f3;cursor:pointer}
+.professions-listbox li:hover{background:#f4fdf9}
+.professions-listbox li:active{transform:translateY(1px)}
+.professions-listbox li[data-profession]{font-weight:600}
+
+/* Professions / carousel */
+.professions-section{padding:28px 0}
+.professions-section h2{margin:0 0 8px}
+.carousel{display:flex;align-items:center;gap:8px;margin:16px 0;position:relative}
+.carousel-track{display:flex;overflow:hidden;width:100%}
+.carousel-slide{min-width:260px;margin-right:12px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#f7fffd,#eefefb);box-shadow:0 6px 18px rgba(12,34,30,0.06)}
+/* profession job card inside carousel */
+.prof-job-card{padding:12px;border-radius:10px;background:#fff;border:1px solid #eef6f5;min-width:220px}
+.prof-job-card h4{margin:0 0 6px;font-size:16px;color:#0e4b44}
+.prof-meta{font-size:13px;color:#6b7f83;margin-bottom:6px}
+.prof-salary{font-weight:700;color:#0a7b66}
+.carousel-prev,.carousel-next{background:#fff;border:1px solid #e6efee;padding:10px;border-radius:8px;cursor:pointer}
+.professions-list{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0;margin:10px 0}
+.professions-list li{padding:8px 12px;border-radius:10px;background:#fff;border:1px solid #f0f4f5}
+
+/* header scroll shrink/expand */
+.site-header{transition:all 240ms ease;will-change:transform,height,padding}
+.site-header.shrink{transform:translateY(-4px);padding:8px 0}
+.site-header.expand{padding:22px 0}
+
+/* more visual weight for active category */
+.category-item.active{box-shadow:0 10px 20px rgba(0,0,0,0.06);transform:translateY(-4px);border-color:transparent}
+
+@media (max-width:900px){
+  .categories-list{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .categories-list{grid-template-columns:repeat(1,1fr)}
+  .header-shell{padding:10px 12px}
+  .nav-links{display:none}
+  .hero-left{min-width:unset}
+  .hero-content{padding:20px}
+  .hero-title{font-size:26px}
+  .carousel-slide{min-width:80%;}
+  .carousel-track{transition:transform 300ms ease}
+  .carousel-prev,.carousel-next{padding:8px}
+  .filter-panel{width:100%;height:100%;max-width:100%;border-radius:0;padding:18px;overflow:auto}
+  .filter-close{right:12px;top:8px}
+  .category-filter-input{padding:12px}
+  .job-card{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:420px){
+  body{padding:12px}
+  .header-shell{padding:8px}
+  .logo-icon{width:40px;height:40px}
+  .site-title{font-size:16px}
+  .cv-btn{padding:8px 10px}
+  .carousel-slide{min-width:92%;padding:14px}
+  .professions-list li{padding:6px 10px;font-size:14px}
+}
+.actions{display:flex;gap:10px;align-items:center}
+.cv-btn{background:#ffb66b;color:#fff;border:none;padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(255,182,107,0.18)}
+.locale,.icon-btn{background:#fff;border:1px solid #eee;padding:8px 10px;border-radius:10px;cursor:pointer}
+
+/* Hero */
+.hero-wrapper{padding:0 12px 40px}
+.hero-content{display:flex;gap:30px;align-items:stretch;padding:48px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff}
+.hero-left{flex:1;min-width:360px}
+.subtitle{font-size:12px;letter-spacing:2px;opacity:0.95;margin-bottom:18px}
+.hero-title{font-size:48px;line-height:1.02;margin:0 0 18px;font-weight:800}
+.hero-desc{font-size:16px;max-width:680px;color:rgba(255,255,255,0.95);margin-bottom:28px}
+.search-form{display:flex;flex-direction:column;gap:18px;max-width:720px}
+.pill{display:flex;align-items:center;padding:18px;border-radius:18px;background:rgba(255,255,255,0.12);backdrop-filter:blur(4px)}
+.pill .icon{margin-right:12px;font-size:18px}
+.search-input{flex:1;border:none;background:transparent;color:#fff;font-size:16px;outline:none}
+.select-pill select{flex:1;border:none;background:transparent;color:#fff;font-size:16px;outline:none}
+.hero-right{width:320px;display:flex;align-items:center}
+.hero-right .recent-searches{width:100%;background:rgba(255,255,255,0.12);padding:22px;border-radius:18px;color:#fff}
+.recent-searches h2{color:rgba(255,255,255,0.95);font-size:14px;margin-top:0;margin-bottom:12px}
+.recent-searches ul{padding:0;margin:0;list-style:none}
+.recent-searches li{padding:12px 0;border-top:1px solid rgba(255,255,255,0.06);opacity:0.95}
+
+/* Spacer / content */
+.spacer{padding:28px 0}
+
+/* Footer */
+.site-footer{margin-top:30px}
+.footer-shell{background:var(--deep);color:#fff;padding:18px;text-align:center}
+.footer-inner{font-weight:500}
+
+@media (max-width:900px){
+  .hero-content{flex-direction:column}
+  .hero-right{width:100%}
+  .hero-title{font-size:34px}
+}
+
+/* Dark theme overrides */
+.dark{
+  --bg:#07121a;
+  --accent1:#05594a;
+  --accent2:#0b6b60;
+  --deep:#052b28;
+  color-scheme: dark;
+}
+
+.dark body, .dark html {background:var(--bg)}
+.dark .header-shell{background:#0b1b1a;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+.dark .site-title{color:#dff7f1}
+.dark .nav-link{color:#bcded6}
+.dark .nav-link:hover{color:#fff}
+.dark .cv-btn{box-shadow:none}
+.dark .hero-content{background:linear-gradient(90deg,var(--accent1),var(--accent2));}
+.dark .hero-desc{color:rgba(255,255,255,0.92)}
+.dark .pill{background:rgba(0,0,0,0.12)}
+.dark .pill .icon{opacity:0.9}
+.dark .recent-searches{background:rgba(0,0,0,0.12);color:#e8f6f2}
+.dark .footer-shell{background:#042a27}
+
+/* smooth theme transition */
+html {transition: background-color 220ms linear, color 220ms linear}
+.header-shell, .hero-content, .footer-shell{transition: background-color 220ms linear, box-shadow 220ms linear}
+
+/* Account modal */
+.overlay{position:fixed;inset:0;background:rgba(7,18,26,0.45);backdrop-filter:blur(2px);z-index:1100}
+.account-modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:1110}
+/* Respect the HTML 'hidden' attribute: ensure modals/overlays are actually hidden when [hidden] is present */
+.filter-modal[hidden], .account-modal[hidden], .overlay[hidden] {
+  display: none !important;
+}
+.account-panel{width:420px;max-width:92%;padding:28px 26px;background:#fff;color:#123;padding-bottom:32px;position:relative;box-shadow:0 30px 80px rgba(10,20,30,0.2)}
+.account-close{position:absolute;right:12px;top:12px;border:none;background:transparent;font-size:22px;cursor:pointer}
+.account-tabs{display:flex;gap:10px;background:#f4f6f8;padding:8px;border-radius:28px;margin:12px 0 18px}
+.account-tabs .tab{background:transparent;border:none;padding:10px 18px;border-radius:20px;cursor:pointer;color:#6b7f83}
+.account-tabs .tab.active{background:#fff;box-shadow:0 8px 20px rgba(12,34,50,0.06);color:var(--accent2);font-weight:700}
+.account-form .field{margin-bottom:14px}
+.account-form label{display:block;margin-bottom:6px;color:#344}
+.account-form input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #eef2f4}
+.actions-row{margin-top:12px}
+.primary-button{background:#ffb66b;color:#075;display:inline-block;border:none;padding:12px 18px;border-radius:14px;font-weight:700;cursor:pointer}
+
+@media (max-width:560px){
+  .account-panel{width:96%;padding:18px}
+}
+
+/* Contact form styles */
+.contact-form{display:block;gap:12px;max-width:520px}
+.contact-form .field{margin-bottom:12px}
+.contact-form label{display:block;margin-bottom:6px;font-weight:600;color:#123}
+.contact-form input[type="text"],.contact-form input[type="email"],.contact-form textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #eef4f3;background:#fff}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-result{margin-top:10px;padding:10px;border-radius:10px;font-weight:600}
+.contact-result.success{background:#e6fbf3;color:#056c4f;border:1px solid rgba(5,108,79,0.08)}
+.contact-result.error{background:#fff2f0;color:#7a1f1f;border:1px solid rgba(122,31,31,0.06)}
+.contact-form .primary-button{display:inline-block}
+.contact-form .ghost-link{margin-left:12px}
+
+
+

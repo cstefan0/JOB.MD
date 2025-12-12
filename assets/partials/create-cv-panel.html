@@ -1,0 +1,45 @@
+<section class="mini-cv">
+  <!-- top reset button removed intentionally -->
+  <h1>Adaugă un CV nou</h1>
+  <form id="miniCvForm" class="mini-cv-form">
+    <input type="hidden" id="cvSavedId" name="saved_id" value="" />
+    <div class="grid-2">
+      <label>Prenumele și numele *
+        <div class="grid-2">
+          <input type="text" name="first" placeholder="de exemplu: Ion" required />
+          <input type="text" name="last" placeholder="de exemplu: Lupu" required />
+        </div>
+      </label>
+    </div>
+    <label>Funcția dorită *
+      <input type="text" name="role" placeholder="Indică funcția dorită" required />
+    </label>
+    <label>Orașul în care dorești să lucrezi *
+      <input name="city" id="cvCity" type="text" placeholder="Ex: Chișinău" required />
+    </label>
+    <label>Numărul de telefon mobil *
+      <input name="phone" id="cvPhone" type="tel" inputmode="numeric" placeholder="Indică numărul de telefon mobil" required />
+    </label>
+    <label>Adresa de email *
+      <input name="email" id="cvEmail" type="email" placeholder="ex: nume@gmail.com" required />
+      <small class="muted">Se acceptă doar adrese @gmail.com</small>
+    </label>
+    <label>Data nașterii
+      <input type="date" name="birthdate" id="cvBirthdate" />
+    </label>
+    <div class="form-actions">
+      <button type="submit" class="primary-button btn">Salvează CV</button>
+    </div>
+    <div id="cvStatus" class="cv-status" aria-live="polite" style="margin-top:8px;font-size:0.95rem;color:#036;min-height:1.2em"></div>
+  </form>
+  <aside class="cv-preview">
+    <div class="preview-card">
+      <h3 id="previewRole">IT Project Manager</h3>
+      <p id="previewName">Ion Lupu</p>
+      <p id="previewCity">Basarabeasca</p>
+      <p id="previewPhone">+373 621 19 605</p>
+      <p id="previewAge">25 ani</p>
+      <!-- preview action buttons removed — use form controls below -->
+    </div>
+  </aside>
+</section>

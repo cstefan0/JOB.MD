@@ -1,0 +1,30 @@
+<div class="contact-panel-inner">
+  <form id="contactForm" class="contact-form">
+    <div class="field">
+      <label for="contactName">Nume</label>
+      <input id="contactName" name="name" type="text" placeholder="Ex: Ion Popa" required />
+    </div>
+
+    <div class="field">
+      <label for="contactEmail">Email</label>
+      <input id="contactEmail" name="email" type="email" placeholder="nume@exemplu.com" required />
+    </div>
+
+    <div class="field">
+      <label for="contactSubject">Subiect</label>
+      <input id="contactSubject" name="subject" type="text" placeholder="Despre ce este mesajul" />
+    </div>
+
+    <div class="field">
+      <label for="contactMessage">Mesaj</label>
+      <textarea id="contactMessage" name="message" rows="6" placeholder="Scrie mesajul tău..." required></textarea>
+    </div>
+
+    <div class="actions-row">
+      <button type="submit" class="primary-button">Trimite mesaj</button>
+      <button type="button" id="contactCancel" class="ghost-link">Anulează</button>
+    </div>
+
+    <div id="contactResult" class="contact-result" aria-live="polite"></div>
+  </form>
+</div>

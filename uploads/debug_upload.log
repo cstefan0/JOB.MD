@@ -1,0 +1,196 @@
+2025-12-01 21:10:45 ERROR: No file uploaded ($_FILES empty)
+2025-12-01 23:29:01 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\phpDD3E.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-01 23:29:01 Detected mime: application/pdf
+2025-12-01 23:29:01 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764628141-66bedeac.pdf
+2025-12-01 23:29:01 DB connection OK
+2025-12-01 23:29:01 DB ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_path' in 'field list'
+2025-12-01 23:29:01 ERROR: Server error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_path' in 'field list'
+2025-12-01 23:35:38 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\phpEAEE.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-01 23:35:38 Detected mime: application/pdf
+2025-12-01 23:35:38 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764628538-46b6a4cd.pdf
+2025-12-01 23:35:38 DB connection OK
+2025-12-01 23:35:38 DB ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_path' in 'field list'
+2025-12-01 23:35:38 ERROR: Server error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_path' in 'field list'
+2025-12-01 23:36:13 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php754D.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-01 23:36:13 Detected mime: application/pdf
+2025-12-01 23:36:13 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764628573-fce134d8.pdf
+2025-12-01 23:36:13 DB connection OK
+2025-12-01 23:36:13 DB ERROR: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_path' in 'field list'
+2025-12-01 23:36:13 ERROR: Server error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_path' in 'field list'
+2025-12-01 23:37:41 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\phpCCC0.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-01 23:37:41 Detected mime: application/pdf
+2025-12-01 23:37:41 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764628661-ba9829de.pdf
+2025-12-01 23:37:41 DB connection OK
+2025-12-01 23:37:41 Insert SQL: uploads/cv-1764628661-ba9829de.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-01 23:37:41 Insert OK, id=7
+2025-12-01 23:38:57 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\phpF62E.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-01 23:38:57 Detected mime: application/pdf
+2025-12-01 23:38:57 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764628737-24a35460.pdf
+2025-12-01 23:38:57 DB connection OK
+2025-12-01 23:38:57 Insert SQL: uploads/cv-1764628737-24a35460.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-01 23:38:57 Insert OK, id=8
+2025-12-01 23:41:18 File upload received: Array
+(
+    [name] => Tabel+pentru+completat__test_plan (3).docx
+    [full_path] => Tabel+pentru+completat__test_plan (3).docx
+    [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+    [tmp_name] => C:\xampp\tmp\php1AD4.tmp
+    [error] => 0
+    [size] => 17969
+)
+
+2025-12-01 23:41:18 Detected mime: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+2025-12-01 23:41:18 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764628878-7a975346.docx
+2025-12-01 23:41:18 DB connection OK
+2025-12-01 23:41:18 Insert SQL: uploads/cv-1764628878-7a975346.docx, Tabel+pentru+completat__test_plan (3).docx, application/vnd.openxmlformats-officedocument.wordprocessingml.document
+2025-12-01 23:41:18 Insert OK, id=9
+2025-12-02 01:12:00 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php24F3.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-02 01:12:00 Detected mime: application/pdf
+2025-12-02 01:12:00 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764634320-59adf520.pdf
+2025-12-02 01:12:00 DB connection OK
+2025-12-02 01:12:00 Insert SQL: uploads/cv-1764634320-59adf520.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-02 01:12:00 Insert OK, id=10
+2025-12-02 01:16:31 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php475D.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-02 01:16:31 Detected mime: application/pdf
+2025-12-02 01:16:31 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764634591-0191c72b.pdf
+2025-12-02 01:16:31 DB connection OK
+2025-12-02 01:16:31 Insert SQL: uploads/cv-1764634591-0191c72b.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-02 01:16:31 Insert OK, id=11
+2025-12-02 01:39:20 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php2DD5.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-02 01:39:20 Detected mime: application/pdf
+2025-12-02 01:39:20 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764635960-48c5d3a5.pdf
+2025-12-02 01:39:20 DB connection OK
+2025-12-02 01:39:20 Insert SQL: uploads/cv-1764635960-48c5d3a5.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-02 01:39:20 Insert OK, id=12
+2025-12-02 16:27:25 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php2ECE.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-02 16:27:25 Detected mime: application/pdf
+2025-12-02 16:27:25 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764689245-3bf0f69a.pdf
+2025-12-02 16:27:25 DB connection OK
+2025-12-02 16:27:25 Insert SQL: uploads/cv-1764689245-3bf0f69a.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-02 16:27:25 Insert OK, id=13
+2025-12-03 00:32:44 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php7347.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-03 00:32:44 Detected mime: application/pdf
+2025-12-03 00:32:44 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764718364-d733eff8.pdf
+2025-12-03 00:32:44 DB connection OK
+2025-12-03 00:32:44 Insert SQL: uploads/cv-1764718364-d733eff8.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-03 00:32:44 Insert OK, id=14
+2025-12-03 08:40:10 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\phpB6EE.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-03 08:40:10 Detected mime: application/pdf
+2025-12-03 08:40:10 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764747610-1e1e76f5.pdf
+2025-12-03 08:40:10 DB connection OK
+2025-12-03 08:40:10 Insert SQL: uploads/cv-1764747610-1e1e76f5.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-03 08:40:10 Insert OK, id=15
+2025-12-03 08:40:56 File upload received: Array
+(
+    [name] => CV Cobzac Ștefan (1) (1).pdf
+    [full_path] => CV Cobzac Ștefan (1) (1).pdf
+    [type] => application/pdf
+    [tmp_name] => C:\xampp\tmp\php6976.tmp
+    [error] => 0
+    [size] => 396474
+)
+
+2025-12-03 08:40:56 Detected mime: application/pdf
+2025-12-03 08:40:56 Saving file to: C:\xampp\htdocs\JOBMD\api/../uploads\cv-1764747656-cb1c233b.pdf
+2025-12-03 08:40:56 DB connection OK
+2025-12-03 08:40:56 Insert SQL: uploads/cv-1764747656-cb1c233b.pdf, CV Cobzac Ștefan (1) (1).pdf, application/pdf
+2025-12-03 08:40:56 Insert OK, id=16

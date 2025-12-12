@@ -1,0 +1,13 @@
+
+<section class="cv-upload">
+  <h1>Încarcă CV</h1>
+  <form id="uploadForm" class="upload-form" enctype="multipart/form-data" method="post" action="/JOBMD/api/upload_cv.php">
+    <label class="file-field">Alege fișier
+      <input type="file" name="cvfile" accept="application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required />
+    </label>
+    <div class="form-actions">
+      <button type="submit" class="primary-button btn">Încarcă CV</button>
+    </div>
+  </form>
+  <div id="uploadResult" class="upload-result" aria-live="polite"></div>
+</section>

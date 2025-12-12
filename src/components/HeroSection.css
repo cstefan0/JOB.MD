@@ -1,0 +1,24 @@
+/* Stiluri pentru componenta HeroSection */
+.hero-wrapper{padding:0 12px 40px}
+.hero-content{display:flex;gap:30px;align-items:stretch;padding:48px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff}
+.hero-left{flex:1;min-width:360px}
+.subtitle{font-size:12px;letter-spacing:2px;opacity:0.95;margin-bottom:18px}
+.hero-title{font-size:48px;line-height:1.02;margin:0 0 18px;font-weight:800}
+.hero-desc{font-size:16px;max-width:680px;color:rgba(255,255,255,0.95);margin-bottom:28px}
+
+.search-form{display:flex;flex-direction:column;gap:18px;max-width:720px}
+.pill{display:flex;align-items:center;padding:18px;border-radius:18px;background:rgba(255,255,255,0.12);backdrop-filter:blur(4px)}
+.pill .icon{margin-right:12px;font-size:18px}
+.search-input{flex:1;border:none;background:transparent;color:#fff;font-size:16px;outline:none}
+.select-pill select{flex:1;border:none;background:transparent;color:#fff;font-size:16px;outline:none}
+
+.hero-right{width:320px;display:flex;align-items:center}
+.hero-right .recent-searches{width:100%;background:rgba(255,255,255,0.12);padding:22px;border-radius:18px;color:#fff}
+.recent-searches h2{color:rgba(255,255,255,0.95);font-size:14px;margin-top:0;margin-bottom:12px}
+.recent-searches ul{padding:0;margin:0;list-style:none}
+.recent-searches li{padding:12px 0;border-top:1px solid rgba(255,255,255,0.06);opacity:0.95}
+
+@media (max-width:900px){
+  .hero-content{flex-direction:column}
+  .hero-right{width:100%;}
+}

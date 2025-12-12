@@ -1,0 +1,727 @@
+﻿<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JJ JobJob</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+  <header class="site-header">
+    <div class="header-shell rounded-xxl container">
+      <div class="left">
+        <div class="brand">
+          <div class="logo-icon">JJ</div>
+          <div class="site-title">JobJob</div>
+        </div>
+      </div>
+      <nav class="center nav-links" aria-label="Main navigation">
+        <button id="accountBtn" class="nav-link" aria-haspopup="dialog" aria-controls="accountModal">
+          <span class="nav-icon"> 
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5z" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 21c0-3.866 3.582-7 9-7s9 3.134 9 7" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="nav-label">Cont</span>
+        </button>
+
+        <a class="nav-link" href="#" data-filter-link aria-label="Filtru">
+          <span class="nav-icon">
+            <!-- filter funnel icon -->
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5h18v2l-7 8v4l-4 2v-6L3 7V5z" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="nav-label">Filtru</span>
+        </a>
+
+        <a class="nav-link" href="#categories" aria-label="Rubrici">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18M3 12h18M3 18h18" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="nav-label">Rubrici</span>
+        </a>
+
+        <a class="nav-link" href="#professions" data-professions-link aria-label="Profesii">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="7" width="18" height="13" rx="2" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 7V5a4 4 0 018 0v2" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="nav-label">Profesii</span>
+        </a>
+         <a id="contactBtn" class="nav-link" href="#" aria-label="Contact">
+          <span class="nav-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 16.5V19a2 2 0 01-2 2 16 16 0 01-15-15 2 2 0 012-2h2.5" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2l-5 5" stroke="#6b7f83" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="nav-label">Contact</span>
+        </a>
+      </nav>
+
+      <div class="right actions">
+        <button id="cvStartBtn" class="cv-btn" aria-haspopup="dialog" aria-controls="cvModal">CV</button>
+        <button id="addJobBtn" class="cv-btn" aria-haspopup="dialog" aria-controls="addJobModal">Adaugare</button>
+        <button class="locale">RO ▾</button>
+        <button id="themeToggle" class="icon-btn" aria-pressed="false" aria-label="Schimba tema">☀️</button>
+        <button class="icon-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+    <main class="page-container">
+      <section class="hero-wrapper">
+        <div class="hero-content rounded-xxl container">
+          <div class="hero-left">
+            <!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>JJ JobJob</title><script defer="defer" src="/static/js/main.3cb26f7f.js"></script><link href="/static/css/main.5619b17d.css" rel="stylesheet"></head><body><div id="root"></div></body></html>
+            <div class="subtitle">DOAR JOBURI CU SALARII INDICATE</div>
+            <h1 class="hero-title">Gaseste jobul potrivit si<br/> vezi salariul din start</h1>
+            <p class="hero-desc">Platforma web creata pentru candidati din Moldova. Filtreaza dupa oras, domeniu sau cuvant cheie si primesti oferte transparente.</p>
+
+            <form class="search-form" id="searchForm">
+              <div class="pill search-pill">
+                <span class="icon">🔍</span>
+                <input type="text" class="search-input" placeholder="Cuvant cheie">
+              </div>
+
+              <div class="pill select-pill">
+                <span class="icon">📍</span>
+                <select class="search-select">
+                  <option>Chisinau</option>
+                  <option>Bălți</option>
+                  <option>Cahul</option>
+                </select>
+              </div>
+            </form>
+          </div>
+
+          <aside class="hero-right">
+            <div class="recent-searches">
+              <h2>ULTIMELE CAUTARI</h2>
+              <ul>
+                <li>Shopping Malldova</li>
+                <li>mall dova</li>
+                <li>Analist meciuri</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="categories" class="categories-section">
+        <div class="container categories-shell rounded-xxl">
+          <ul class="categories-list">
+            <li class="category-item" data-category="IT"><span class="cat-icon"><img src="assets/img/icons/it.svg" alt="IT icon"></span><span class="cat-label">IT, Programare</span></li>
+            <li class="category-item" data-category="Retail"><span class="cat-icon"><img src="assets/img/icons/retail.svg" alt="Retail icon"></span><span class="cat-label">Comerț cu amănuntul</span></li>
+            <li class="category-item" data-category="Finante"><span class="cat-icon"><img src="assets/img/icons/finance.svg" alt="Finante icon"></span><span class="cat-label">Contabilitate, economiști</span></li>
+            <li class="category-item" data-category="Constructii"><span class="cat-icon"><img src="assets/img/icons/construct.svg" alt="Constructii icon"></span><span class="cat-label">Construcții, Reparații</span></li>
+            <li class="category-item" data-category="HR"><span class="cat-icon"><img src="assets/img/icons/hr.svg" alt="HR icon"></span><span class="cat-label">Resurse Umane, HR</span></li>
+            <li class="category-item" data-category="Ingineri"><span class="cat-icon"><img src="assets/img/icons/engineer.svg" alt="Ingineri icon"></span><span class="cat-label">Ingineri</span></li>
+            <li class="category-item" data-category="Marketing"><span class="cat-icon"><img src="assets/img/icons/marketing.svg" alt="Marketing icon"></span><span class="cat-label">Marketing</span></li>
+            <li class="category-item" data-category="Sport"><span class="cat-icon"><img src="assets/img/icons/service.svg" alt="Personal icon"></span><span class="cat-label">Personal de serviciu</span></li>
+            <li class="category-item" data-category="Retail"><span class="cat-icon"><img src="assets/img/icons/store.svg" alt="Magazine icon"></span><span class="cat-label">Magazine, Depozitare</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="professions" class="professions-section">
+        <div class="container rounded-xxl">
+          <h2>Caută după profesii</h2>
+          <p class="muted">Alege din profesiile populare sau răsfoiește recomandările noastre.</p>
+
+          <div class="carousel" aria-roledescription="carousel">
+            <button class="carousel-prev" aria-label="Anterior">‹</button>
+            <div class="carousel-track">
+              <div class="carousel-slide">
+                <h3>Programare</h3>
+                <p>Frontend, Backend, DevOps — locuri cu salarii afișate.</p>
+              </div>
+              <div class="carousel-slide">
+                <h3>Marketing</h3>
+                <p>Online, Content, Social — poziții remote și part-time.</p>
+              </div>
+              <div class="carousel-slide">
+                <h3>HR & Recrutare</h3>
+                <p>Recruiteri, HR generalisti, training.</p>
+              </div>
+            </div>
+            <button class="carousel-next" aria-label="Următor">›</button>
+          </div>
+
+          <ul class="professions-list">
+            <li>Inginerie</li>
+            <li>Contabilitate</li>
+            <li>Design</li>
+            <li>Sănătate</li>
+            <li>Vânzări</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="spacer">
+        <div class="container">
+          <!-- Results: filtered jobs will appear here -->
+          <div id="results" class="job-results" aria-live="polite">
+            <!-- results inserted by JS -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell rounded-xxl">
+        <div class="footer-inner">© 2025 JobJob. Toate drepturile rezervate.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      // Fallback: ensure Filtru button opens filter modal
+      document.addEventListener('DOMContentLoaded', function() {
+        var filtruBtn = document.querySelector('[data-filter-link], [aria-label="Filtru"]');
+        var filterModal = document.getElementById('filterModal');
+        var filterOverlay = document.getElementById('filterOverlay');
+        if (filtruBtn && filterModal && filterOverlay) {
+          filtruBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            filterModal.hidden = false;
+            filterOverlay.hidden = false;
+            filterModal.style.display = 'flex';
+            filterOverlay.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+            var firstInput = filterModal.querySelector('input,select');
+            if (firstInput) firstInput.focus();
+            console.debug('Fallback: Filtru button opened filter modal');
+          });
+        }
+      });
+    </script>
+    <script src="assets/js/static-helpers.js"></script>
+    <script src="assets/js/cv-create.js"></script>
+    <script src="assets/js/cv-upload.js"></script>
+    <script src="assets/js/contact.js"></script>
+    <script>
+      // Simple fallback wiring for Add Job modal to ensure button works
+      (function(){
+        function qs(id){return document.getElementById(id)}
+        const addBtn = qs('addJobBtn');
+        const addOverlay = qs('addJobOverlay');
+        const addModal = qs('addJobModal');
+        const addClose = qs('addJobClose');
+        const addCancel = qs('addJobCancel');
+        const addForm = qs('addJobForm');
+        const addResult = qs('addJobResult');
+
+        function open(){ if(addOverlay) addOverlay.hidden=false; if(addModal){ addModal.hidden=false; addModal.style.display='flex'; } document.body.style.overflow='hidden'; }
+        function close(){ if(addOverlay) addOverlay.hidden=true; if(addModal){ addModal.hidden=true; addModal.style.display='none'; } document.body.style.overflow=''; }
+
+        if(addBtn) addBtn.addEventListener('click', function(e){ e.preventDefault(); open(); });
+        if(addClose) addClose.addEventListener('click', function(e){ e.preventDefault(); close(); });
+        if(addCancel) addCancel.addEventListener('click', function(e){ e.preventDefault(); close(); });
+        if(addOverlay) addOverlay.addEventListener('click', function(e){ if(e.target===addOverlay) close(); });
+
+        if(addForm){
+          addForm.addEventListener('submit', async function(e){
+            e.preventDefault();
+            // show browser validation messages if form is invalid
+            if(addForm && !addForm.checkValidity()){ addForm.reportValidity(); return; }
+            if(addResult) { addResult.textContent=''; addResult.className='contact-result'; }
+            const form = new FormData(addForm);
+            const payload = {};
+            form.forEach((v,k)=>{ payload[k]=v; });
+            try{
+              try{ console.debug && console.debug('Inline AddJob submit payload', payload); }catch(e){}
+              const res = await fetch(new URL('api/add_job.php', location.href).href, { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload) });
+              const json = await res.json();
+              if(res.ok && json.success){
+                if(addResult){ addResult.className='contact-result success'; addResult.textContent = json.message || 'Adăugat'; }
+                setTimeout(()=>{ close(); location.reload(); }, 800);
+              } else {
+                if(addResult){ addResult.className='contact-result error'; addResult.textContent = (json && (json.error||json.message)) || 'Eroare'; }
+              }
+            }catch(err){
+              if(addResult){ addResult.className='contact-result error'; addResult.textContent = 'Eroare de rețea'; }
+            }
+          });
+        }
+      })();
+    </script>
+      <script>
+        // Delegated safety: ensure Add Job button always opens the modal
+        document.addEventListener('click', function(e){
+          try{
+            const btn = e.target.closest && e.target.closest('#addJobBtn');
+            if(!btn) return;
+            console.debug && console.debug('Delegated handler: addJobBtn clicked');
+            const overlay = document.getElementById('addJobOverlay');
+            const modal = document.getElementById('addJobModal');
+            if(overlay){ overlay.hidden = false; overlay.style.display = 'block'; overlay.style.zIndex = 9999; }
+            if(modal){ modal.hidden = false; modal.style.display = 'flex'; modal.style.zIndex = 10000; }
+            document.body.style.overflow = 'hidden';
+            // focus first input if present
+            try{ const fi = modal && modal.querySelector('input,select,textarea,button'); if(fi) fi.focus(); }catch(e){}
+          }catch(err){ console.warn('Add Job delegated handler error', err); }
+        });
+        // Close on Escape
+        document.addEventListener('keydown', function(ev){ 
+          if(ev.key === 'Escape'){ 
+            const overlay = document.getElementById('addJobOverlay'); 
+            const modal = document.getElementById('addJobModal'); 
+            if(overlay) overlay.hidden=true; 
+            if(modal) modal.hidden=true; 
+            document.body.style.overflow=''; 
+          } 
+        });
+      </script>
+      <script>
+        // Delegated handlers specifically for Add Job modal (close and submit)
+        document.addEventListener('click', function(e){
+          try{
+            // close X or cancel button inside add modal
+            const closeBtn = e.target.closest && (e.target.closest('#addJobClose') || e.target.closest('#addJobCancel'));
+            if(closeBtn){
+              const overlay = document.getElementById('addJobOverlay');
+              const modal = document.getElementById('addJobModal');
+              if(overlay){ overlay.hidden = true; overlay.style.display='none'; }
+              if(modal){ modal.hidden = true; modal.style.display='none'; }
+              document.body.style.overflow = '';
+              return;
+            }
+
+            // click on overlay (close when clicking directly on overlay)
+            const overlayEl = e.target.closest && e.target.closest('#addJobOverlay');
+            if(overlayEl && e.target === overlayEl){
+              const modal = document.getElementById('addJobModal');
+              overlayEl.hidden = true; overlayEl.style.display='none';
+              if(modal){ modal.hidden = true; modal.style.display='none'; }
+              document.body.style.overflow = '';
+              return;
+            }
+          }catch(err){ console.warn('Add Job delegated close handler error', err); }
+        });
+
+        // Delegated submit handler in case form-specific handlers didn't bind
+        document.addEventListener('submit', async function(e){
+          try{
+            const form = e.target && e.target.id === 'addJobForm' ? e.target : null;
+            if(!form) return; // not our form
+            e.preventDefault();
+            console.debug && console.debug('Delegated submit caught for #addJobForm');
+            if(form && !form.checkValidity()){ form.reportValidity(); return; }
+            const addResult = document.getElementById('addJobResult');
+            if(addResult){ addResult.textContent=''; addResult.className='contact-result'; }
+            const fd = new FormData(form);
+            const payload = {};
+            fd.forEach((v,k)=> payload[k]=v);
+            console.debug && console.debug('Delegated AddJob payload', payload);
+            // send
+            const res = await fetch(new URL('api/add_job.php', location.href).href, { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(payload) });
+            let json = {};
+            try{ json = await res.json(); }catch(e){ console.warn('Invalid JSON response', e); }
+            if(res.ok && json && json.success){
+              if(addResult){ addResult.className='contact-result success'; addResult.textContent = json.message || 'Adăugat'; }
+              // reload after small delay
+              setTimeout(()=>{ location.reload(); }, 700);
+            } else {
+              if(addResult){ addResult.className='contact-result error'; addResult.textContent = (json && (json.error||json.message)) || 'Eroare la adăugare'; }
+            }
+          }catch(err){ console.error('Delegated add job submit error', err); const addResult = document.getElementById('addJobResult'); if(addResult){ addResult.className='contact-result error'; addResult.textContent = 'Eroare de rețea sau JS'; } }
+        }, true);
+      </script>
+      <script>
+        // Delegated handlers to ensure Filter modal closes reliably (X, overlay click, Escape)
+        document.addEventListener('click', function(e){
+          try{
+            // close button (X) or any element with class 'filter-close'
+            const closeBtn = e.target.closest && (e.target.closest('#filterClose') || e.target.closest('.filter-close'));
+            if(closeBtn){
+              const fmodal = document.getElementById('filterModal');
+              const foverlay = document.getElementById('filterOverlay');
+              if(fmodal){ fmodal.hidden = true; try{ fmodal.style.display='none'; }catch(e){} }
+              if(foverlay){ foverlay.hidden = true; try{ foverlay.style.display='none'; }catch(e){} }
+              document.body.style.overflow = '';
+              return;
+            }
+
+            // overlay click (for filter) - close only if click directly on overlay
+            const fo = e.target.closest && e.target.closest('#filterOverlay');
+            if(fo && e.target === fo){
+              const fmodal = document.getElementById('filterModal');
+              fo.hidden = true; try{ fo.style.display='none'; }catch(e){}
+              if(fmodal){ fmodal.hidden = true; try{ fmodal.style.display='none'; }catch(e){} }
+              document.body.style.overflow = '';
+              return;
+            }
+          }catch(err){ console.warn('Filter delegated handler error', err); }
+        });
+
+        // also close filter modal on Escape key
+        document.addEventListener('keydown', function(ev){ if(ev.key === 'Escape'){ const foverlay = document.getElementById('filterOverlay'); const fmodal = document.getElementById('filterModal'); if(foverlay) foverlay.hidden=true; if(fmodal) fmodal.hidden=true; document.body.style.overflow=''; } });
+      </script>
+    <script>
+      // Universal fallback: force close filter modal on X click
+      document.addEventListener('DOMContentLoaded', function() {
+        var filterClose = document.getElementById('filterClose');
+        var filterModal = document.getElementById('filterModal');
+        var filterOverlay = document.getElementById('filterOverlay');
+        if (filterClose && filterModal && filterOverlay) {
+          filterClose.addEventListener('click', function(e) {
+            e.preventDefault();
+            filterModal.hidden = true;
+            filterModal.style.display = 'none';
+            filterOverlay.hidden = true;
+            filterOverlay.style.display = 'none';
+            document.body.style.overflow = '';
+          });
+        }
+      });
+    </script>
+    <!-- Professions modal (list box) -->
+    <div id="professionsOverlay" class="overlay" hidden></div>
+    <div id="professionsModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="professionsTitle" hidden>
+      <div class="filter-panel rounded-xxl">
+        <button id="professionsClose" class="filter-close" aria-label="Inchide">×</button>
+        <h2 id="professionsTitle">Profesii</h2>
+        <p class="muted">Selectează o profesie pentru a vedea joburi relevante.</p>
+        <div class="professions-listbox">
+          <ul>
+            <li data-profession="IT, Programare">IT, Programare</li>
+            <li data-profession="Achiziții">Achiziții</li>
+            <li data-profession="Bănci, creditare">Bănci, creditare</li>
+            <li data-profession="Comerț cu amănuntul">Comerț cu amănuntul</li>
+            <li data-profession="Contabilitate, economiști">Contabilitate, economiști</li>
+            <li data-profession="Construcții, Reparații">Construcții, Reparații</li>
+            <li data-profession="Design">Design</li>
+            <li data-profession="HR">Resurse Umane, HR</li>
+            <li data-profession="Marketing">Marketing, Publicitate</li>
+            <li data-profession="Medicină, farmacie">Medicină, farmacie</li>
+            <li data-profession="Vânzări">Vânzări</li>
+            <li data-profession="Transport, Logistică">Transport, Logistică</li>
+            <li data-profession="Suport clienți">Suport clienți</li>
+            <li data-profession="Muncă la distanță">Muncă la distanță</li>
+            <li data-profession="Voluntariat">Voluntariat</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- Add job modal -->
+    <div id="addJobOverlay" class="overlay" hidden></div>
+    <div id="addJobModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="addJobTitle" hidden>
+      <div class="filter-panel rounded-xxl">
+        <button id="addJobClose" class="filter-close" aria-label="Inchide">×</button>
+        <h2 id="addJobTitle">Adaugă ofertă de lucru</h2>
+        <form id="addJobForm" class="filter-form">
+          <label>Titlu
+            <input name="title" class="filter-input" placeholder="Ex: Programator Frontend" required />
+          </label>
+          <label>Locatie (oras)
+            <input name="city" class="filter-input" placeholder="Ex: Chisinau" />
+          </label>
+          <label>Profesie
+            <input name="profession" class="filter-input" placeholder="Ex: IT, Programare" />
+          </label>
+          <label>Categoria
+            <input name="category" class="filter-input" placeholder="Ex: IT" />
+          </label>
+          <label>Tip job
+            <select name="job_type">
+              <option value="Full-time">Full-time</option>
+              <option value="Part-time">Part-time</option>
+              <option value="Remote">Remote</option>
+              <option value="Contract">Contract</option>
+            </select>
+          </label>
+          <label>Salariu minim
+            <input name="salary_min" type="number" class="filter-input" placeholder="min" />
+          </label>
+          <label>Salariu maxim
+            <input name="salary_max" type="number" class="filter-input" placeholder="max" />
+          </label>
+          <label>Descriere
+            <textarea name="description" class="filter-input" rows="4" placeholder="Detalii job"></textarea>
+          </label>
+          <div class="actions-row">
+            <button type="submit" class="primary-button">Adaugă oferta</button>
+            <button type="button" id="addJobCancel" class="ghost-link">Anulează</button>
+          </div>
+          <div id="addJobResult" class="contact-result" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+    <!-- Filter modal -->
+    <div id="filterOverlay" class="overlay" hidden></div>
+    <div id="filterModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="filterTitle" hidden>
+      <div class="filter-panel rounded-xxl">
+        <button id="filterClose" class="filter-close" aria-label="Inchide">×</button>
+        <h2 id="filterTitle">Filtre</h2>
+        <form id="filterForm" class="filter-form">
+          <label> Cuvânt cheie
+            <input name="q" class="filter-input" placeholder="Ex: programator, HR" />
+          </label>
+          <label> Oras
+            <select name="city">
+              <option value="">Oras</option>
+              <option>Chisinau</option>
+              <option>Anenii Noi</option>
+              <option>Bălți</option>
+              <option>Briceni</option>
+              <option>Cahul</option>
+              <option>Călărași</option>
+              <option>Căușeni</option>
+              <option>Cimișlia</option>
+              <option>Criuleni</option>
+              <option>Dondușeni</option>
+              <option>Drochia</option>
+              <option>Dubăsari</option>
+              <option>Edineț</option>
+              <option>Fălești</option>
+              <option>Florești</option>
+              <option>Glodeni</option>
+              <option>Hîncești</option>
+              <option>Ialoveni</option>
+              <option>Leova</option>
+              <option>Nisporeni</option>
+              <option>Ocnița</option>
+              <option>Orhei</option>
+              <option>Rezina</option>
+              <option>Rîșcani</option>
+              <option>Sîngerei</option>
+              <option>Soroca</option>
+              <option>Strășeni</option>
+              <option>Șoldănești</option>
+              <option>Ștefan Vodă</option>
+              <option>Taraclia</option>
+              <option>Telenesti</option>
+              <option>Ungheni</option>
+            </select>
+          </label>
+          <label> Tip job
+            <select name="type" multiple size="4">
+              <option>Full-time</option>
+              <option>Part-time</option>
+              <option>Remote</option>
+              <option>Contract</option>
+            </select>
+            <small class="muted">(select multiple: Ctrl/Cmd+click)</small>
+          </label>
+          <label> Categoria
+            <select name="category" multiple size="4">
+              <option>IT</option>
+              <option>Finante</option>
+              <option>Retail</option>
+              <option>Constructii</option>
+              <option>HR</option>
+              <option>Marketing</option>
+              <option>Ingineri</option>
+            </select>
+          </label>
+          <label> Salariu (MDL)
+            <div style="display:flex;gap:8px">
+              <input name="salary_min" type="number" placeholder="min" style="width:120px;padding:8px;border-radius:8px;border:1px solid #eef4f3" />
+              <input name="salary_max" type="number" placeholder="max" style="width:120px;padding:8px;border-radius:8px;border:1px solid #eef4f3" />
+            </div>
+          </label>
+          <div class="actions-row">
+            <button type="submit" class="primary-button">Aplică filtre</button>
+            <button type="button" id="filterClear" class="ghost-link">Șterge</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- Account modal -->
+    <div id="accountOverlay" class="overlay" hidden></div>
+    <div id="accountModal" class="account-modal" role="dialog" aria-modal="true" aria-labelledby="accountTitle" hidden>
+      <div class="account-panel rounded-xxl">
+        <button id="accountClose" class="account-close" aria-label="Inchide">×</button>
+        <h2 id="accountTitle">Creeaza cont nou</h2>
+        <div class="account-tabs">
+          <button class="tab active" data-view="login">Autentificare</button>
+          <button class="tab" data-view="register">Inregistrare</button>
+        </div>
+
+        <form id="accountForm" class="account-form">
+          <!-- fields will change depending on view -->
+          <div class="field" data-for="register">
+            <label>Nume complet</label>
+            <input name="fullname" placeholder="Prenume si nume" />
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input name="email" type="email" placeholder="nume@exemplu.com" required />
+          </div>
+          <div class="field" data-for="register">
+            <label>Telefon</label>
+            <input name="phone" placeholder="+373 xxx xxx" />
+          </div>
+          <div class="field">
+            <label>Parola</label>
+            <input name="password" type="password" placeholder="Creeaza parola" required />
+          </div>
+
+          <div class="actions-row">
+            <button id="accountSubmit" class="primary-button">Creeaza cont</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- Two-Factor (2FA) modal (used for login code entry) -->
+    <div id="twoFactorOverlay" class="overlay" hidden></div>
+    <div id="twoFactorModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="twoFactorTitle" hidden>
+      <div class="filter-panel rounded-xxl">
+        <button id="twoFactorClose" class="filter-close" aria-label="Inchide">×</button>
+        <h2 id="twoFactorTitle">Verificare cod</h2>
+        <p class="muted">Am trimis un cod numeric pe email. Introdu codul pentru a finaliza autentificarea.</p>
+        <form id="twoFactorForm" class="filter-form">
+          <label>Cod (6 cifre)
+            <input id="twoFactorInput" name="code" class="filter-input" placeholder="Ex: 123456" inputmode="numeric" pattern="\d{6}" required />
+          </label>
+          <div class="actions-row">
+            <button type="submit" class="primary-button">Verifică cod</button>
+            <button type="button" id="twoFactorCancel" class="ghost-link">Anulează</button>
+          </div>
+          <div id="twoFactorResult" class="contact-result" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+      <!-- Contact modal -->
+      <div id="contactOverlay" class="overlay" hidden></div>
+      <div id="contactModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle" hidden>
+        <div class="filter-panel rounded-xxl">
+          <button id="contactClose" class="filter-close" aria-label="Inchide">×</button>
+          <h2 id="contactTitle">Contact</h2>
+          <p class="muted">Trimite-ne un mesaj și vom reveni cât de curând.</p>
+          <div id="contactPanelInner" class="panel-inner"></div>
+        </div>
+      </div>
+    <!-- CV modal (integrated create/upload) -->
+    <div id="cvOverlay" class="overlay" hidden></div>
+    <div id="cvModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="cvTitle" hidden>
+      <div class="filter-panel rounded-xxl cv-modal">
+        <button id="cvClose" class="filter-close" aria-label="Inchide">×</button>
+        <h2 id="cvTitle">CV - Meniu</h2>
+        <div class="cv-start-menu" id="cvStartMenu">
+          <p>Alege o acțiune:</p>
+          <div class="actions-row">
+            <button id="openCreateCv" class="primary-button">Creează CV</button>
+            <button id="openUploadCv" class="primary-button">Încarcă CV</button>
+          </div>
+        </div>
+
+        <!-- Global back button for CV panels (shown when a panel is active) -->
+        <div style="margin-top:12px;">
+          <button id="cvPanelBack" class="ghost-link hidden" style="display:none;" aria-hidden="true">← Înapoi</button>
+        </div>
+
+        <div id="createCvPanel" class="cv-panel hidden" data-loaded="false">
+          <div class="panel-inner"></div>
+        </div>
+
+        <div id="uploadCvPanel" class="cv-panel hidden" data-loaded="false">
+          <div class="panel-inner"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/cv-panel-loader.js"></script>
+    <script>
+      // Simple UI for CV modal: open/close and panel switching using lazy loader
+      (function(){
+        const startBtn = document.getElementById('cvStartBtn');
+        const overlay = document.getElementById('cvOverlay');
+        const modal = document.getElementById('cvModal');
+        const closeBtn = document.getElementById('cvClose');
+        const startMenu = document.getElementById('cvStartMenu');
+        const createPanel = document.getElementById('createCvPanel');
+        const uploadPanel = document.getElementById('uploadCvPanel');
+        const openCreate = document.getElementById('openCreateCv');
+        const openUpload = document.getElementById('openUploadCv');
+        const cvPanelBack = document.getElementById('cvPanelBack');
+        const cvTitle = document.getElementById('cvTitle');
+
+        function showModal(){
+          // always reset to start menu when opening the CV modal
+          try{ startMenu.classList.remove('hidden'); }catch(e){}
+          try{ createPanel.classList.add('hidden'); }catch(e){}
+          try{ uploadPanel.classList.add('hidden'); }catch(e){}
+          try{ if(cvPanelBack){ cvPanelBack.classList.add('hidden'); cvPanelBack.style.display='none'; cvPanelBack.setAttribute('aria-hidden','true'); } }catch(e){}
+          try{ if(cvTitle) cvTitle.classList.remove('hidden'); }catch(e){}
+          try{ const fp = modal && modal.querySelector && modal.querySelector('.filter-panel'); if(fp) fp.classList.remove('cv-panel-open'); }catch(e){}
+          try{ document && document.body && document.body.classList && document.body.classList.remove('cv-panel-open'); }catch(e){}
+          overlay.hidden = false; modal.hidden = false;
+        }
+        function hideModal(){ overlay.hidden = true; modal.hidden = true; startMenu.classList.remove('hidden'); createPanel.classList.add('hidden'); uploadPanel.classList.add('hidden'); try{ const fp = modal && modal.querySelector && modal.querySelector('.filter-panel'); if(fp) fp.classList.remove('cv-panel-open'); }catch(e){} try{ document && document.body && document.body.classList && document.body.classList.remove('cv-panel-open'); }catch(e){} }
+
+        startBtn.addEventListener('click', showModal);
+        closeBtn.addEventListener('click', hideModal);
+        overlay.addEventListener('click', hideModal);
+
+        openCreate.addEventListener('click', async function(){
+          startMenu.classList.add('hidden');
+          try{
+            const panelInner = createPanel.querySelector('.panel-inner');
+            await window.CVPanelLoader.loadCreate(panelInner);
+            createPanel.classList.remove('hidden');
+            if (cvPanelBack) { cvPanelBack.classList.remove('hidden'); try{ cvPanelBack.style.display='inline-block'; cvPanelBack.removeAttribute('aria-hidden'); }catch(e){} }
+            // hide the modal title/menu header when panel is active
+            if (cvTitle) cvTitle.classList.add('hidden');
+            try{ const fp = modal && modal.querySelector && modal.querySelector('.filter-panel'); if(fp) fp.classList.add('cv-panel-open'); }catch(e){}
+            try{ document && document.body && document.body.classList && document.body.classList.add('cv-panel-open'); }catch(e){}
+          }catch(e){
+            console.error(e);
+            startMenu.classList.remove('hidden');
+          }
+        });
+
+        openUpload.addEventListener('click', async function(){
+          startMenu.classList.add('hidden');
+          try{
+            const panelInner = uploadPanel.querySelector('.panel-inner');
+            await window.CVPanelLoader.loadUpload(panelInner);
+            uploadPanel.classList.remove('hidden');
+            if (cvPanelBack) { cvPanelBack.classList.remove('hidden'); try{ cvPanelBack.style.display='inline-block'; cvPanelBack.removeAttribute('aria-hidden'); }catch(e){} }
+            // hide the modal title/menu header when panel is active
+            if (cvTitle) cvTitle.classList.add('hidden');
+            try{ const fp = modal && modal.querySelector && modal.querySelector('.filter-panel'); if(fp) fp.classList.add('cv-panel-open'); }catch(e){}
+            try{ document && document.body && document.body.classList && document.body.classList.add('cv-panel-open'); }catch(e){}
+          }catch(e){
+            console.error(e);
+            startMenu.classList.remove('hidden');
+          }
+        });
+
+        if (cvPanelBack) cvPanelBack.addEventListener('click', function(e){
+          e.preventDefault();
+          createPanel.classList.add('hidden');
+          uploadPanel.classList.add('hidden');
+          startMenu.classList.remove('hidden');
+          cvPanelBack.classList.add('hidden');
+          try{ cvPanelBack.style.display='none'; }catch(e){}
+          try{ if(cvTitle) cvTitle.classList.remove('hidden'); }catch(e){}
+          try{ startMenu.style.display = ''; }catch(e){}
+          try{ const fp = modal && modal.querySelector && modal.querySelector('.filter-panel'); if(fp) fp.classList.remove('cv-panel-open'); }catch(e){}
+          try{ document && document.body && document.body.classList && document.body.classList.remove('cv-panel-open'); }catch(e){}
+        });
+      })();
+        // Contact modal wiring: lazy-load partial into panel-inner
+        (function(){
+          const btn = document.getElementById('contactBtn');
+          const overlay = document.getElementById('contactOverlay');
+          const modal = document.getElementById('contactModal');
+          const close = document.getElementById('contactClose');
+          const panelInner = document.getElementById('contactPanelInner');
+          if (!btn || !overlay || !modal || !panelInner) return;
+          btn.addEventListener('click', async function(e){
+            e.preventDefault();
+            overlay.hidden = false; modal.hidden = false;
+            try{
+              await window.CVPanelLoader.loadContact(panelInner);
+            }catch(err){
+              console.error(err);
+              panelInner.innerHTML = '<p>Nu s-a putut încărca formularul. Încearcă reîncărcarea paginii.</p>';
+            }
+          });
+          close && close.addEventListener('click', function(){ overlay.hidden = true; modal.hidden = true; });
+          overlay && overlay.addEventListener('click', function(){ overlay.hidden = true; modal.hidden = true; });
+        })();
+    </script>
+  </body>
+</html>
+
+          
+          
+
+
+

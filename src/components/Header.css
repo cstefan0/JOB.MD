@@ -1,0 +1,27 @@
+/* Header shell (white rounded container) */
+.site-header {
+  margin-bottom: 28px;
+}
+
+.header-shell {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background: #fff;
+  padding: 14px 22px;
+  box-shadow: 0 10px 30px rgba(21,38,61,0.06);
+}
+
+.brand{display:flex;align-items:center;gap:12px}
+.logo-icon{
+  width:40px;height:40px;border-radius:8px;background:linear-gradient(180deg,#0fb1a8,#00c28a);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.site-title{font-weight:700;font-size:18px;color:#20343a}
+
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-link{background:transparent;border:none;color:#6b7f83;font-weight:600;cursor:pointer}
+.nav-link:hover{color:#20343a}
+
+.actions{display:flex;gap:10px;align-items:center}
+.cv-btn{background:#ffb66b;color:#fff;border:none;padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(255,182,107,0.2)}
+.locale{background:#fff;border:1px solid #eee;padding:8px 10px;border-radius:10px;cursor:pointer}
+.icon-btn{background:#fff;border:1px solid #eee;padding:8px 10px;border-radius:10px;cursor:pointer}

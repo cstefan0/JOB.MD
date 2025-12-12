@@ -1,0 +1,7 @@
+/* Light fallback if used outside hero */
+.recent-searches{
+  background:#fff;border-radius:12px;padding:16px;border:1px solid #e6eef0;color:#20343a
+}
+.recent-searches h2{font-size:14px;margin:0 0 8px;color:#6fb9a9}
+.recent-searches ul{list-style:none;padding:0;margin:0}
+.recent-searches li{padding:12px 0;border-top:1px solid #f0f4f5}
